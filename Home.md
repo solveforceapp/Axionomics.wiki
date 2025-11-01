@@ -172,4 +172,4 @@ For full documenomics, see [Documenomics Wiki](https://github.com/axionomics/doc
 - **Related Nomos**: Cybernomics (III++++++++++++++++), Hoplonomics (II++++++++++++++++).
 - **Citations**: [Web:0] On network symmetry in cyber-economics (Symmetronomics tie-in); [Web:1] Polyhedral gateways (Polyhedronomics link).
 
-**Last Updated**: October 31, 2025. Edit on GitHub: [Edit this page](https://github.com/axionomics/portalonomics/edit/main/docs/wiki/Portalonomics.md).
+**Last Updated**: October 31, 2025. Edit on GitHub: [Edit this page](https://github.com/solveforceapp/Axionomics/edit/main/docs/wiki/Portalonomics.md).
